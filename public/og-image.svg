@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="s" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0b1116"/><stop offset=".7" stop-color="#3b3027"/><stop offset="1" stop-color="#1a201c"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#s)"/>
+  <path d="M0 560 L300 470 L480 380 L560 350 L640 346 L720 360 L800 395 L860 380 L885 355 L910 372 L1000 430 L1200 500 L1200 630 L0 630 Z" fill="#2a3a2c"/>
+  <path d="M560 350 L640 346 L720 360 L700 372 L670 365 L640 378 L610 366 L585 376 Z" fill="#eef1f3"/>
+  <text x="80" y="150" fill="#e5ad55" font-family="Georgia, serif" font-size="26" letter-spacing="6">MOUNT KILIMANJARO · 5,895 M</text>
+  <text x="80" y="235" fill="#f4efe6" font-family="Georgia, serif" font-size="64">Your Journey to the Roof of Africa</text>
+  <text x="80" y="310" fill="#f0c987" font-family="Georgia, serif" font-size="64">Starts Here.</text>
+</svg>
